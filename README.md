@@ -111,4 +111,4 @@ The project included troubleshooting of:
 
 ## AWS Architecture Diagram
 
-![AWS Architecture](architecture/architecture.png)
+![AWS Architecture](architecture/architecture.svg)
